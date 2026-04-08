@@ -10,3 +10,11 @@
 6. 最后输出成功数与失败数
 7. 额外要求：支持 --dry-run，仅打印计划改名结果，不真正执行 rename
 */
+
+async function rename_files(){
+    
+}
+
+async function evert_manage(){
+    const emitter = new EventEmitter()
+}
