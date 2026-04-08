@@ -1,0 +1,11 @@
+{
+  "name": "module-01",
+  "version": "1.0.0",
+  "description": "Module 01: Math Calculator",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "lzj",
+  "license": "MIT"
+}
